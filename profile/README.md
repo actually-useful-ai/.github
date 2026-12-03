@@ -2,7 +2,7 @@
 
 Language-model applications and tools for building software people can use.
 
-[![About the maker](https://img.shields.io/badge/About_the_maker-Visit-2563eb?style=flat-square)](https://lukesteuber.com) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/actually-useful-ai?tab=repositories)
+[About](https://lukesteuber.com) · [Public repositories](https://github.com/actually-useful-ai?tab=repositories)
 
 ## Start here
 
@@ -14,7 +14,6 @@ I build model-specific tools with a concrete job: compare research, help draft a
 | --- | --- |
 | [Accessibility Devkit](https://github.com/actually-useful-ai/accessibility-devkit) | Code-level accessibility tools, with optional language-model assistance and Model Context Protocol tools. |
 | [Intentional UX](https://github.com/actually-useful-ai/intentional-ux) | Examines product task paths with accessibility built in. |
-| [Consensus](https://github.com/actually-useful-ai/consensus) | Compares research and arguments from multiple language models. |
 | [Universal Chat](https://github.com/actually-useful-ai/ux-llm-universal) | A shared interface for chat and media across model providers. |
 | [Humanize](https://github.com/actually-useful-ai/humanize) | A writing plugin for clearer documentation and code comments. |
 
@@ -32,4 +31,6 @@ Start with the README in the relevant repository for installation, supported cli
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+
+Profile content is licensed under the [MIT License](../LICENSE).
